@@ -1,0 +1,6 @@
+Libraries used for this project are:
+
+pandas
+numpy
+scikit-learn
+matplotlib
